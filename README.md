@@ -2,6 +2,9 @@
 
 <h1 align="center">Not A Simulator</h1>
 
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License Apache-2.0"></a> <a href="https://github.com/not-a-simulator/not-a-simulator/labels/good%20first%20issue"><img src="https://img.shields.io/github/issues/not-a-simulator/not-a-simulator/good%20first%20issue" alt="good first issues"></a></p>
+
+
 <p align="center"><b>Mirror and control your real iPhone from your Mac, in its own window.</b><br>
 Free · Works in the EU, where Apple's iPhone Mirroring is unavailable · No Xcode, no Developer Mode, nothing installed on the iPhone</p>
 
@@ -69,6 +72,15 @@ No multi-finger gestures (pinch), no wireless video yet, no built-in video recor
 
 **Not A Simulator** est une app Mac gratuite qui affiche votre iPhone en direct dans une fenêtre et le pilote à la souris et au clavier. C'est l'alternative à la Recopie de l'iPhone, indisponible en France et dans l'UE. Rien à installer sur l'iPhone, ni Xcode ni Mode développeur. [Télécharger](https://not-a-simulator.neodigit.fr/#telecharger).
 
+## Contributing
+
+Not A Simulator is open source (Apache-2.0) and made by a small team. You can help:
+- **Code**: start with a [good first issue](https://github.com/not-a-simulator/not-a-simulator/labels/good%20first%20issue), then read [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Test**: tell us whether your iPhone model works ([report a bug](https://github.com/not-a-simulator/not-a-simulator/issues/new/choose)).
+- **Translate** the app into your language.
+
+**Contribuer** : le projet est open source (Apache-2.0). Commencez par une [good first issue](https://github.com/not-a-simulator/not-a-simulator/labels/good%20first%20issue), signalez si votre modèle d'iPhone fonctionne, ou aidez à traduire l'app. Voir [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Feedback and support
 
 Questions, bugs and ideas: open an [issue](../../issues). Security reports: see [SECURITY.md](SECURITY.md).
@@ -77,4 +89,6 @@ Questions, bugs and ideas: open an [issue](../../issues). Security reports: see 
 
 Designed and developed by [Neodigit](https://neodigit.fr) (Jimmy Lefevre, Dijon, France). The source code is developed on Neodigit's own GitLab; this repository hosts the public page, issues and release notes.
 
-iPhone, Mac and macOS are trademarks of Apple Inc. Not A Simulator is an independent project, not affiliated with Apple.
+Not A Simulator is an independent project by Neodigit, not affiliated with, endorsed or sponsored by Apple Inc. iPhone, Mac, macOS and AssistiveTouch are trademarks of Apple Inc. Bluetooth® is a registered trademark of Bluetooth SIG, Inc.
+
+License: [Apache-2.0](LICENSE). Name and logo: [TRADEMARKS.md](TRADEMARKS.md).
